@@ -1,7 +1,8 @@
-# Sileo
-[![Build](https://github.com/Sileo/Sileo/actions/workflows/main.yml/badge.svg)](https://github.com/Sileo/Sileo/actions/workflows/main.yml)
+# Sileo Android (`wwn-sileo-android`)
 
-A modern APT package manager frontend
+> **Notice:** This repository is an unofficial port of the official [Sileo](https://github.com/Sileo/Sileo) package manager frontend for Android, maintained by the Wawona project.
+
+A modern APT package manager frontend.
 
 # Info
 
